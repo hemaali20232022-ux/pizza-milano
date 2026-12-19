@@ -1,0 +1,11 @@
+# Keep Vercel deployment fast & lightweight (originals stay untouched on disk)
+صور البيتزا/
+صورة الخلفية/
+اصناف البيتزا و اسعارها و مكوناتها/
+ارقام التواصل و الحجز و العنوان/
+docs/
+public/optimized/
+/design.deb_*.jpg
+Layer 1 copy.png
+dist/
+node_modules/
