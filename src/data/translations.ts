@@ -74,6 +74,56 @@ export const TRANSLATIONS: Record<
     hoursLabel: string;
     addressLabel: string;
     phonesLabel: string;
+    // Editorial Navigation
+    navHero: string;
+    navTable: string;
+    navMenu: string;
+    navSignatures: string;
+    navStudio: string;
+    // Rotating Platter Hero
+    heroBadge: string;
+    heroCtaTable: string;
+    heroCtaCustomize: string;
+    heroFeaturedLabel: string;
+    prevDish: string;
+    nextDish: string;
+    // Marquee Ticker
+    marqueeItems: string[];
+    // Set Your Own Table Builder
+    tableSectionEyebrow: string;
+    tableSectionTitle: string;
+    tableSectionSubtitle: string;
+    yourTableTitle: string;
+    tableEmptyHint: string;
+    addTableToCart: string;
+    tableAddedToast: string;
+    clearTable: string;
+    quickAddStripLabel: string;
+    searchMenuPlaceholder: string;
+    onTheTableCount: string;
+    // Editorial Banner & Menu Grid
+    bannerEyebrow: string;
+    bannerHeadline: string;
+    bannerSub: string;
+    menuSectionTitle: string;
+    addToTableBtn: string;
+    customizeBtn: string;
+    quickAddCartBtn: string;
+    // Expanding Gallery Strips
+    galleryEyebrow: string;
+    galleryTitle: string;
+    galleryItems: Array<{ title: string; caption: string }>;
+    // Chef's Signatures Carousel
+    carouselEyebrow: string;
+    carouselHeadlines: [string, string, string];
+    carouselSubtitle: string;
+    // Studio Section Header
+    studioEyebrow: string;
+    studioTitle: string;
+    studioSubtitle: string;
+    // Misc
+    noSearchResults: string;
+    serviceNoticeShort: string;
   }
 > = {
   ar: {
@@ -151,6 +201,81 @@ export const TRANSLATIONS: Record<
     hoursLabel: 'مواعيد العمل',
     addressLabel: 'العنوان',
     phonesLabel: 'التواصل والحجز',
+    navHero: 'الرئيسية',
+    navTable: 'سفرتك',
+    navMenu: 'المنيو',
+    navSignatures: 'المميزة',
+    navStudio: 'صمّم بيتزتك',
+    heroBadge: 'مرسى مطروح • ٣ عصراً – ٢ صباحاً',
+    heroCtaTable: 'جهّز سفرتك الآن',
+    heroCtaCustomize: 'خصّص داخل العلبة',
+    heroFeaturedLabel: 'بيتزا مميزة من الفرن',
+    prevDish: 'الصنف السابق',
+    nextDish: 'الصنف التالي',
+    marqueeItems: [
+      'بيتزا ميلانو — مرسى مطروح',
+      '٢٦ صنف بيتزا إيطالية أصلية',
+      'عجينة طازجة ومكونات حقيقية',
+      'مواعيد العمل: ٣ عصراً – ٢ صباحاً',
+      'الخدمة ١٢٪ صالة فقط • ٠٪ توصيل',
+      'طريق الكورنيش — منطقة التليفزيون',
+    ],
+    tableSectionEyebrow: 'تفاعلي • على طريقتك',
+    tableSectionTitle: 'جهّز سفرتك بنفسك',
+    tableSectionSubtitle:
+      'اضغط (+) على أي بيتزا لتظهر فوراً كصورة علوية واقعية فوق الطاولة الدائرية مع حساب السعر اللحظي.',
+    yourTableTitle: 'سفرتك المختارة',
+    tableEmptyHint: 'اختر أصناف البيتزا من القائمة أو الشريط بالأسفل لتظهر على الطاولة هنا.',
+    addTableToCart: 'أضف السفرة للسلة',
+    tableAddedToast: 'تمت إضافة السفرة للسلة!',
+    clearTable: 'تصفير',
+    quickAddStripLabel: 'إضافة سريعة للطاولة',
+    searchMenuPlaceholder: 'ابحث عن بيتزا أو مكون...',
+    onTheTableCount: 'أصناف على الطاولة',
+    bannerEyebrow: 'نكهة إيطالية أصيلة',
+    bannerHeadline: 'مكونات طازجة، فرن ساخن، وطعم لا يُنسى',
+    bannerSub: '٢٦ صنفاً محضّراً يومياً بأسعار واضحة وحجم قياسي واحد للجميع.',
+    menuSectionTitle: 'قائمة بيتزا ميلانو الكاملة',
+    addToTableBtn: '+ للسفرة',
+    customizeBtn: 'خصّص',
+    quickAddCartBtn: '+ للسلة',
+    galleryEyebrow: 'أجواء ميلانو',
+    galleryTitle: 'تجربة بيتزا ميلانو',
+    galleryItems: [
+      {
+        title: 'مطبخ بيتزا ميلانو',
+        caption: 'تحضير يومي طازج في قلب مرسى مطروح على طريق الكورنيش.',
+      },
+      {
+        title: 'هوية إيطالية أصيلة',
+        caption: 'شغف بالتفاصيل من أول طبقة صوص حتى آخر رشة زعتر.',
+      },
+      {
+        title: 'بيتزا ميلانو المميزة',
+        caption: 'تشكيلة لحوم على الطريقة الإيطالية مع موتزاريلا ذائبة.',
+      },
+      {
+        title: 'تغليف يحفظ السخونة',
+        caption: 'علبة بيتزا ميلانو المطبوعة لتصلك طازجة وساخنة.',
+      },
+      {
+        title: 'سي فود فاخر',
+        caption: 'جمبري وسبيط بالطريقة الإيطالية من مطبخنا مباشرة.',
+      },
+    ],
+    carouselEyebrow: 'اختيارات الشيف في ميلانو',
+    carouselHeadlines: [
+      'لذيذة بشكل لا يُقاوم.',
+      'طعم إيطالي يفوق الخيال.',
+      'مخبوزة على أصولها.',
+    ],
+    carouselSubtitle: 'تصفّح أشهر ٦ بيتزات طلباً وأضفها مباشرة للسلة أو خصّصها داخل العلبة.',
+    studioEyebrow: 'استوديو التحضير التفاعلي',
+    studioTitle: 'افتح العلبة وجهّز بيتزتك',
+    studioSubtitle:
+      'تحكّم في المكونات بالطبقات الحقيقية على الـ Canvas، وتابع الإيصال الورقي والخبز والتغليف خطوة بخطوة.',
+    noSearchResults: 'لا توجد أصناف مطابقة للبحث.',
+    serviceNoticeShort: 'الخدمة: ١٢٪ صالة فقط / ٠٪ توصيل',
   },
   en: {
     brandTagline: 'Authentic Italian Pizza, Made Your Way',
@@ -227,5 +352,80 @@ export const TRANSLATIONS: Record<
     hoursLabel: 'Working Hours',
     addressLabel: 'Address',
     phonesLabel: 'Contact & Reservations',
+    navHero: 'Home',
+    navTable: 'Table',
+    navMenu: 'Menu',
+    navSignatures: 'Signatures',
+    navStudio: 'Pizza Studio',
+    heroBadge: 'Marsa Matrouh • 3:00 PM – 2:00 AM',
+    heroCtaTable: 'Set Your Table',
+    heroCtaCustomize: 'Customize in Box',
+    heroFeaturedLabel: 'Featured From The Oven',
+    prevDish: 'Previous Dish',
+    nextDish: 'Next Dish',
+    marqueeItems: [
+      'PIZZA MILANO — MARSA MATROUH',
+      '26 AUTHENTIC ITALIAN PIZZAS',
+      'REAL INGREDIENTS & STONE-BAKED DOUGH',
+      'OPEN DAILY: 3:00 PM – 2:00 AM',
+      '12% SERVICE DINE-IN ONLY • 0% DELIVERY',
+      'CORNICHE ROAD — TELEVISION AREA',
+    ],
+    tableSectionEyebrow: 'Interactive • Live Builder',
+    tableSectionTitle: 'SET YOUR OWN TABLE',
+    tableSectionSubtitle:
+      'Tap (+) on any pizza to drop realistic top-down cutouts onto the circular platter with live price calculation.',
+    yourTableTitle: 'YOUR TABLE',
+    tableEmptyHint: 'Pick pizzas from the menu list or quick strip below to place them on your table.',
+    addTableToCart: 'Add Table to Cart',
+    tableAddedToast: 'Table added to cart!',
+    clearTable: 'Clear',
+    quickAddStripLabel: 'Quick-Add Cutouts',
+    searchMenuPlaceholder: 'Search pizza or ingredient...',
+    onTheTableCount: 'items on table',
+    bannerEyebrow: 'Authentic Italian Craft',
+    bannerHeadline: 'FRESH INGREDIENTS, FIERCE OVEN, HONEST FLAVOUR',
+    bannerSub: '26 handcrafted pizzas with verified prices and one standard size.',
+    menuSectionTitle: 'SIGNATURE MENU (26 PIZZAS)',
+    addToTableBtn: '+ Table',
+    customizeBtn: 'Customize',
+    quickAddCartBtn: '+ Cart',
+    galleryEyebrow: 'Atmosphere & Craft',
+    galleryTitle: 'DINING AT PIZZA MILANO',
+    galleryItems: [
+      {
+        title: 'The Kitchen',
+        caption: 'Crafted daily on Corniche Road, Television Area, Marsa Matrouh.',
+      },
+      {
+        title: 'Italian Heritage',
+        caption: 'Bold identity built from sauce to thyme and golden melted cheese.',
+      },
+      {
+        title: 'Milano Signature',
+        caption: 'Italian-style assorted meats layered with rich mozzarella.',
+      },
+      {
+        title: 'Branded Packaging',
+        caption: 'Custom Pizza Milano box engineered to lock in oven heat.',
+      },
+      {
+        title: 'Fresh Seafood',
+        caption: 'Italian-style shrimp and calamari prepared fresh to order.',
+      },
+    ],
+    carouselEyebrow: "Chef's Signatures of Milano",
+    carouselHeadlines: [
+      'DANGEROUSLY DELICIOUS.',
+      'MUCH TOO DELICIOUS.',
+      'WILDLY DELICIOUS.',
+    ],
+    carouselSubtitle: 'Swipe our top 6 most-ordered creations — add straight to cart or customize in the box.',
+    studioEyebrow: 'Interactive Box & Canvas Studio',
+    studioTitle: 'OPEN THE BOX & CRAFT IT',
+    studioSubtitle:
+      'Toggle real PNG topping layers on live HTML5 Canvas, review the paper receipt, bake, and pack.',
+    noSearchResults: 'No pizzas match your search.',
+    serviceNoticeShort: 'Service: 12% Dine-in only / 0% Delivery',
   },
 };
